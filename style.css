@@ -1,0 +1,28 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s ease-in-out;
+}
+
+/* Responsividade extra */
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .carousel-item img {
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+}
