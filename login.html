@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Meu Site</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="index.html">MeuSite</a>
+  </nav>
+
+  <!-- Formulário de Login -->
+  <div class="container mt-5">
+    <h2 class="text-center">Login</h2>
+    <form id="loginForm" class="mx-auto" style="max-width: 400px;">
+      <div class="form-group">
+        <label for="email">E-mail:</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="form-group">
+        <label for="senha">Senha:</label>
+        <input type="password" class="form-control" id="senha" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+    </form>
+    <div id="mensagem" class="text-center mt-3"></div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p>&copy; 2025 MeuSite. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script>
+    $('#loginForm').submit(function(e) {
+      e.preventDefault();
+      const email = $('#email').val();
+      const senha = $('#senha').val();
+      if (email === "admin@site.com" && senha === "1234") {
+        $('#mensagem').html('<div class="alert alert-success">Login bem-sucedido!</div>');
+      } else {
+        $('#mensagem').html('<div class="alert alert-danger">Credenciais inválidas.</div>');
+      }
+    });
+  </script>
+</body>
+</html>
